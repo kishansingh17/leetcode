@@ -10,6 +10,7 @@
 | [0231-power-of-two](https://github.com/kishansingh0366/leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/kishansingh17/leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/kishansingh17/leetcode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/kishansingh17/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/kishansingh17/leetcode/tree/master/2469-convert-the-temperature) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kishansingh17/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Bit Manipulation
@@ -133,4 +134,8 @@
 | [0450-delete-node-in-a-bst](https://github.com/kishansingh17/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/kishansingh17/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/kishansingh17/leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/kishansingh17/leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
