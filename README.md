@@ -9,6 +9,7 @@
 | [0189-rotate-array](https://github.com/kishansingh17/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/kishansingh0366/leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/kishansingh17/leetcode/tree/master/0509-fibonacci-number) |
+| [2235-add-two-integers](https://github.com/kishansingh17/leetcode/tree/master/2235-add-two-integers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kishansingh17/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Bit Manipulation
 |  |
