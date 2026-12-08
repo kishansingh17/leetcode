@@ -36,6 +36,7 @@
 | [0704-binary-search](https://github.com/kishansingh0366/leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kishansingh0366/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1480-running-sum-of-1d-array](https://github.com/kishansingh0366/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/kishansingh17/leetcode/tree/master/1929-concatenation-of-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/kishansingh17/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kishansingh17/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kishansingh17/leetcode/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/kishansingh17/leetcode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
