@@ -16,6 +16,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/kishansingh17/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/kishansingh0366/leetcode/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
@@ -31,6 +32,7 @@
 | [0031-next-permutation](https://github.com/kishansingh17/leetcode/tree/master/0031-next-permutation) |
 | [0054-spiral-matrix](https://github.com/kishansingh17/leetcode/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/kishansingh17/leetcode/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/kishansingh17/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kishansingh0366/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/kishansingh17/leetcode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/kishansingh17/leetcode/tree/master/0485-max-consecutive-ones) |
